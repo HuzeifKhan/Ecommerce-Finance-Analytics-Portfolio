@@ -71,9 +71,9 @@
 ---
 
 <!-- RUN-SUMMARY:START -->
-> ✅ Last successful refresh: **2026-11-28 10:43 CET**  
-> ⏱️ Duration: **583 min 55 sec**  
-> 🌍 UTC: **2026-11-28 09:43 UTC**
+> ✅ Last successful refresh: **2026-11-29 10:46 CET**  
+> ⏱️ Duration: **586 min 52 sec**  
+> 🌍 UTC: **2026-11-29 09:46 UTC**
 <!-- RUN-SUMMARY:END -->
 
 ---
